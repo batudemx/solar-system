@@ -31,8 +31,11 @@ jobs:
       - name: Run Unit Tests
         run: npm test
 
-      - name: oylesine
-        run: echo "hello world"
+      - name: archive test result
+        uses: actions/upload-artifact@v4
+        with:
+          name:  Mocha-Test-Result
+          path: test-results.xml
 
   code-coverage:
       name: Code Coverage
