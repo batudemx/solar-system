@@ -34,7 +34,7 @@ jobs:
       - name: oylesine
         run: echo "hello world"
 
-    code-coverage:
+  code-coverage:
       name: Code Coverage
       runs-on: ubuntu-latest
       steps:
