@@ -2,8 +2,7 @@ name: Solar System CI
 
 on:
   push:
-    branches:[main, feature/deneme]
-  
+  workflow_dispatch:
 # Her job aynı bağlantı bilgisini kullansın diye workflow seviysinde
 env:
   MONGO_URI: 'mongodb://localhost:27017/superData'
