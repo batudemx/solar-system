@@ -2,7 +2,7 @@ name: Solar System CI
 
 on:
   push:
-    branches:[main,'feature/**']
+    branches:[main, feature/deneme]
   
 # Her job aynı bağlantı bilgisini kullansın diye workflow seviysinde
 env:
