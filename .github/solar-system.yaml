@@ -3,11 +3,11 @@ name: Solar System CI
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [feature]
   pull_request:
     branches: [main]
 
-# Her job aynı bağlantı bilgisini kullansın diye workflow seviyesinde
+# Her job aynı bağlantı bilgisini kullansın diye workflow seviysinde
 env:
   MONGO_URI: 'mongodb://localhost:27017/superData'
   MONGO_USERNAME: non-prod-user
